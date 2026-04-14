@@ -1,0 +1,3 @@
+# Kế thừa bộ quy tắc mặc định của Flutter
+# (Nếu là dự án Dart thuần, bạn có thể dùng: include: package:lints/recommended.yaml)
+include: package:flutter_lints/flutter.yaml
